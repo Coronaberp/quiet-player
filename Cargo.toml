@@ -1,0 +1,20 @@
+[package]
+name = "quiet-player"
+version = "0.1.0"
+edition = "2021"
+description = "A minimal video site viewer with popup blocking"
+
+[dependencies]
+tao = "0.37.2"
+wry = "0.57.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+url = "2"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[target.'cfg(windows)'.build-dependencies]
+winresource = "0.1"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+gtk = "0.18"
+webkit2gtk = { version = "=2.0.2", features = ["v2_40"] }

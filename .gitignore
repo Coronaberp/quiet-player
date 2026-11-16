@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+core
+core.*
+/target/
+/.build-tools/
+/.github/workflows/build.yml
+/desktop.py
+/style.css
+/install.py
+/app.py
+/index.html
+/quiet-player.desktop
